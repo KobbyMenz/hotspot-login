@@ -235,7 +235,7 @@ button {
   margin: auto;
   padding: 2.6rem;
   overflow: visible;
-  border: 0.2rem solid var(--accent-dark);
+  border: 0.125rem solid var(--accent-dark);
   border-radius: 1.875rem;
   /* background: #fff; */
   background: linear-gradient(
